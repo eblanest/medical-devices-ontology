@@ -1,0 +1,1901 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#"
+     xml:base="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:vann="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#vann:"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:terms="http://purl.org/dc/terms/"
+     xmlns:medical-devices-ontology="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology">
+        <owl:versionIRI rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology/1.0"/>
+        <dc:creator>Eric Blanes Tallada / eblanest@uoc.edu</dc:creator>
+        <dc:description>This ontology models the European catalogue of medical devices and in vitro diagnostic devices within the regulatory framework of MDR (EU 2017/745) and IVDR (EU 2017/746), representing devices, manufacturers, risk classes, identified risks, incidents and field safety corrective actions (FSCA).</dc:description>
+        <dc:title>European Medical Devices and In Vitro Diagnostic Devices Ontology</dc:title>
+        <terms:bibliographicCitation>Eric Blanes Tallada. European Medical Devices and In Vitro Diagnostic Devices Ontology. Version v1.0. Retrieved from: http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology/1.0</terms:bibliographicCitation>
+        <terms:created>2026-04-02</terms:created>
+        <terms:issued>2026-04-03</terms:issued>
+        <terms:language>en</terms:language>
+        <terms:license>https://creativecommons.org/licenses/by/4.0/</terms:license>
+        <terms:modified>2026-04-03</terms:modified>
+        <terms:publisher>Universitat Oberta de Catalunya</terms:publisher>
+        <vann:preferredNamespacePrefix>mdo</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology</vann:preferredNamespaceUri>
+        <rdfs:label>European Medical Devices and In Vitro Diagnostic Devices Ontology</rdfs:label>
+        <owl:versionInfo>v1.0</owl:versionInfo>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/description -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/description"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/title -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/title"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/bibliographicCitation -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/bibliographicCitation"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/language -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/language"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/publisher -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/publisher"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#vann:preferredNamespacePrefix -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#vann:preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#vann:preferredNamespaceUri -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#vann:preferredNamespaceUri"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#sameAs -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2000/01/rdf-schema#sameAs"/>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#versionIRI -->
+
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionIRI"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#affectsDevice -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#affectsDevice">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:comment>Relates an incident to the device affected by it.</rdfs:comment>
+        <rdfs:label>affects device</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#affectsDeviceType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#affectsDeviceType">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType"/>
+        <rdfs:comment>Relates a risk to the type of device it primarily affects.</rdfs:comment>
+        <rdfs:label>affects device type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#associatedWithRisk -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#associatedWithRisk">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:comment>Relates an incident to the risk associated with it.</rdfs:comment>
+        <rdfs:label>associated with risk</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#exposedToRisk -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#exposedToRisk">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:comment>Relates a device to a risk to which it is exposed.</rdfs:comment>
+        <rdfs:label>exposed to risk</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasActionType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasActionType">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionType"/>
+        <rdfs:comment>Relates a field safety corrective action to its action type.</rdfs:comment>
+        <rdfs:label>has action type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasCompetentAuthority -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasCompetentAuthority">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#CompetentAuthority"/>
+        <rdfs:comment>Relates a manufacturer to the competent authority responsible for its supervision.</rdfs:comment>
+        <rdfs:label>has competent authority</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasDeviceType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasDeviceType">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType"/>
+        <rdfs:comment>Relates a device to its controlled device type.</rdfs:comment>
+        <rdfs:label>has device type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasIncidentType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasIncidentType">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IncidentType"/>
+        <rdfs:comment>Relates an incident to its controlled incident type.</rdfs:comment>
+        <rdfs:label>has incident type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasProbability -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasProbability">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ProbabilityLevel"/>
+        <rdfs:comment>Relates a risk to its probability level.</rdfs:comment>
+        <rdfs:label>has probability</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRegulatoryFramework -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRegulatoryFramework">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RegulatoryFramework"/>
+        <rdfs:comment>Relates a device to the regulatory framework under which it is classified.</rdfs:comment>
+        <rdfs:label>has regulatory framework</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRiskCategory -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRiskCategory">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskCategory"/>
+        <rdfs:comment>Relates a risk to its general risk category.</rdfs:comment>
+        <rdfs:label>has risk category</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRiskClass -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRiskClass">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>Relates a device to its regulatory risk class.</rdfs:comment>
+        <rdfs:label>has risk class</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRiskType -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRiskType">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskType"/>
+        <rdfs:comment>Relates a risk to its specific risk type.</rdfs:comment>
+        <rdfs:label>has risk type</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasSeverity -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasSeverity">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeverityLevel"/>
+        <rdfs:comment>Relates a risk to its severity level.</rdfs:comment>
+        <rdfs:label>has severity</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasStatus -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasStatus">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionStatus"/>
+        <rdfs:comment>Relates a field safety corrective action to its action status.</rdfs:comment>
+        <rdfs:label>has status</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#locatedInCountry -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#locatedInCountry">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Country"/>
+        <rdfs:comment>Relates a manufacturer to the country in which it is located or registered.</rdfs:comment>
+        <rdfs:label>located in country</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#manufacturedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#manufacturedBy">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:comment>Relates a device to the manufacturer responsible for it.</rdfs:comment>
+        <rdfs:label>manufactured by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#reportedBy -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#reportedBy">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:comment>Relates an incident to the manufacturer or reporting organization that reported it.</rdfs:comment>
+        <rdfs:label>reported by</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#respondsToIncident -->
+
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#respondsToIncident">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:comment>Relates a field safety corrective action to the incident that motivated it.</rdfs:comment>
+        <rdfs:label>responds to incident</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#actionDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#actionDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>The date on which the corrective action was initiated.</rdfs:comment>
+        <rdfs:label>action date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#authorizationNumber -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#authorizationNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The authorization number assigned to a manufacturer.</rdfs:comment>
+        <rdfs:label>authorization number</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#closureDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#closureDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>The date on which the corrective action was closed, when available.</rdfs:comment>
+        <rdfs:label>closure date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#contactEmail -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#contactEmail">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The contact email of a manufacturer.</rdfs:comment>
+        <rdfs:label>contact email</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#correctiveActionTaken -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#correctiveActionTaken">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>Indicates whether a corrective action has been taken in response to the incident.</rdfs:comment>
+        <rdfs:label>corrective action taken</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#countriesAffected -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#countriesAffected">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The countries or territorial scope affected by the corrective action.</rdfs:comment>
+        <rdfs:label>countries affected</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#countryReported -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#countryReported">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The country in which the incident was reported.</rdfs:comment>
+        <rdfs:label>country reported</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#detectionDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#detectionDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>The date on which an incident was detected.</rdfs:comment>
+        <rdfs:label>detection date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#deviceId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#deviceId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The identifier of a device in the dataset.</rdfs:comment>
+        <rdfs:label>device ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#deviceName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#deviceName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The name of a device.</rdfs:comment>
+        <rdfs:label>device name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#devicesAffected -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#devicesAffected">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The number or description of devices affected by the corrective action.</rdfs:comment>
+        <rdfs:label>devices affected</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eudamedFSCARef -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eudamedFSCARef">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The EUDAMED reference assigned to a field safety corrective action.</rdfs:comment>
+        <rdfs:label>EUDAMED FSCA reference</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eudamedIncidentRef -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eudamedIncidentRef">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The EUDAMED reference assigned to an incident.</rdfs:comment>
+        <rdfs:label>EUDAMED incident reference</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eudamedSRN -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eudamedSRN">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The Single Registration Number of a manufacturer in EUDAMED.</rdfs:comment>
+        <rdfs:label>EUDAMED SRN</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eventDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#eventDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>The date on which the incident event occurred.</rdfs:comment>
+        <rdfs:label>event date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#fscaDescription -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#fscaDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A textual description of a field safety corrective action.</rdfs:comment>
+        <rdfs:label>FSCA description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#fscaId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#fscaId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The identifier of a field safety corrective action in the dataset.</rdfs:comment>
+        <rdfs:label>FSCA ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#imdrfCode -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#imdrfCode">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The IMDRF code associated with a risk.</rdfs:comment>
+        <rdfs:label>IMDRF code</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#incidentDescription -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#incidentDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A textual description of an incident.</rdfs:comment>
+        <rdfs:label>incident description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#incidentId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#incidentId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The identifier of an incident in the dataset.</rdfs:comment>
+        <rdfs:label>incident ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#intendedPurpose -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#intendedPurpose">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The intended medical or diagnostic purpose of a device.</rdfs:comment>
+        <rdfs:label>intended purpose</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isActive -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isActive">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>Indicates whether the device is an active device.</rdfs:comment>
+        <rdfs:label>is active</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isIVD -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isIVD">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>Indicates whether the device is an in vitro diagnostic device.</rdfs:comment>
+        <rdfs:label>is IVD</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isImplantable -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isImplantable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>Indicates whether the device is implantable.</rdfs:comment>
+        <rdfs:label>is implantable</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isReusable -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isReusable">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:comment>Indicates whether the device is reusable.</rdfs:comment>
+        <rdfs:label>is reusable</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#manufacturerId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#manufacturerId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The identifier of a manufacturer in the dataset.</rdfs:comment>
+        <rdfs:label>manufacturer ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#manufacturerName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#manufacturerName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The name of a manufacturer.</rdfs:comment>
+        <rdfs:label>manufacturer name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#outcome -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#outcome">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The reported outcome of an incident.</rdfs:comment>
+        <rdfs:label>outcome</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#patientAge -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#patientAge">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:comment>The age of the patient associated with the incident, when available.</rdfs:comment>
+        <rdfs:label>patient age</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#patientSex -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#patientSex">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The sex of the patient associated with the incident, when available.</rdfs:comment>
+        <rdfs:label>patient sex</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#reportDate -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#reportDate">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+        <rdfs:comment>The date on which an incident was reported.</rdfs:comment>
+        <rdfs:label>report date</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#riskDescription -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#riskDescription">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>A textual description of a risk.</rdfs:comment>
+        <rdfs:label>risk description</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#riskId -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#riskId">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The identifier of a risk in the dataset.</rdfs:comment>
+        <rdfs:label>risk ID</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#riskName -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#riskName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The name of a risk.</rdfs:comment>
+        <rdfs:label>risk name</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#scope -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#scope">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The scope of a field safety corrective action.</rdfs:comment>
+        <rdfs:label>scope</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#udiDI -->
+
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#udiDI">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment>The unique device identification of a device.</rdfs:comment>
+        <rdfs:label>UDI-DI</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionStatus -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionStatus">
+        <rdfs:comment>A controlled value representing the status of a corrective action.</rdfs:comment>
+        <rdfs:label>Action Status</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionType">
+        <rdfs:comment>A controlled category representing the type of corrective action taken.</rdfs:comment>
+        <rdfs:label>Action Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActiveDevice -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActiveDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:comment>A device whose operation depends on a source of energy other than that directly generated by the human body or gravity.</rdfs:comment>
+        <rdfs:label>Active Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#CompetentAuthority -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#CompetentAuthority">
+        <rdfs:comment>A national or regional authority responsible for the regulatory oversight of devices.</rdfs:comment>
+        <rdfs:label>Competent Authority</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Country -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Country">
+        <rdfs:comment>A country associated with manufacturers, incidents or corrective actions in the ontology.</rdfs:comment>
+        <rdfs:label>Country</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasDeviceType"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRegulatoryFramework"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RegulatoryFramework"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasRiskClass"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#manufacturedBy"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A medical device or in vitro diagnostic device represented in the ontology.</rdfs:comment>
+        <rdfs:label>Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType">
+        <rdfs:comment>A controlled category representing the type of a device.</rdfs:comment>
+        <rdfs:label>Device Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasActionType"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasStatus"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionStatus"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#respondsToIncident"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A corrective action taken in the field in response to an incident affecting a device.</rdfs:comment>
+        <rdfs:label>Field Safety Corrective Action</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ImplantableDevice -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ImplantableDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:comment>A device intended to be totally or partially introduced into the human body.</rdfs:comment>
+        <rdfs:label>Implantable Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#InVitroDiagnosticDevice -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#InVitroDiagnosticDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:comment>A device regulated as an in vitro diagnostic device under the IVDR framework.</rdfs:comment>
+        <rdfs:label>In Vitro Diagnostic Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#affectsDevice"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#associatedWithRisk"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#hasIncidentType"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IncidentType"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#reportedBy"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>A reported incident associated with a device and its identified risks.</rdfs:comment>
+        <rdfs:label>Incident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IncidentType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IncidentType">
+        <rdfs:comment>A controlled category representing the type of a reported incident.</rdfs:comment>
+        <rdfs:label>Incident Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer">
+        <rdfs:comment>An organization responsible for designing, producing or marketing a device.</rdfs:comment>
+        <rdfs:label>Manufacturer</rdfs:label>
+        <rdfs:sameAs>http://xmlns.com/foaf/0.1/Organization</rdfs:sameAs>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MedicalDevice -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MedicalDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:comment>A device regulated as a medical device under the MDR framework.</rdfs:comment>
+        <rdfs:label>Medical Device</rdfs:label>
+        <rdfs:sameAs>http://dbpedia.org/resource/Medical_device</rdfs:sameAs>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ProbabilityLevel -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ProbabilityLevel">
+        <rdfs:comment>A controlled value indicating the probability level of a risk.</rdfs:comment>
+        <rdfs:label>Probability Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RegulatoryFramework -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RegulatoryFramework">
+        <rdfs:comment>A regulatory framework under which a device is classified, such as MDR or IVDR.</rdfs:comment>
+        <rdfs:label>Regulatory Framework</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ReusableDevice -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ReusableDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <rdfs:comment>A device intended to be reused after appropriate cleaning, disinfection or sterilization.</rdfs:comment>
+        <rdfs:label>Reusable Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk">
+        <rdfs:comment>A risk identified in relation to a device, incident or safety context.</rdfs:comment>
+        <rdfs:label>Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskCategory -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskCategory">
+        <rdfs:comment>A controlled category used to group risks according to their general nature.</rdfs:comment>
+        <rdfs:label>Risk Category</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass">
+        <rdfs:comment>A controlled category representing the regulatory risk class assigned to a device.</rdfs:comment>
+        <rdfs:label>Risk Class</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskType -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskType">
+        <rdfs:comment>A controlled category representing the specific type of a risk.</rdfs:comment>
+        <rdfs:label>Risk Type</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeverityLevel -->
+
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeverityLevel">
+        <rdfs:comment>A controlled value indicating the severity level of a risk.</rdfs:comment>
+        <rdfs:label>Severity Level</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#AEMPS -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#AEMPS">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#CompetentAuthority"/>
+        <rdfs:comment>The Spanish Agency of Medicines and Medical Devices.</rdfs:comment>
+        <rdfs:label>AEMPS</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#AdverseEvent -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#AdverseEvent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IncidentType"/>
+        <rdfs:comment>An incident type representing an adverse event related to a device.</rdfs:comment>
+        <rdfs:label>Adverse Event</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#BfArM -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#BfArM">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#CompetentAuthority"/>
+        <rdfs:comment>The German Federal Institute for Drugs and Medical Devices.</rdfs:comment>
+        <rdfs:label>BfArM</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#BiologicalRisk -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#BiologicalRisk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskCategory"/>
+        <rdfs:comment>A risk category related to biological contamination or biological effects.</rdfs:comment>
+        <rdfs:label>Biological Risk</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassA -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for in vitro diagnostic devices.</rdfs:comment>
+        <rdfs:label>Class A</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassB -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassB">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for in vitro diagnostic devices.</rdfs:comment>
+        <rdfs:label>Class B</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassC -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassC">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for in vitro diagnostic devices.</rdfs:comment>
+        <rdfs:label>Class C</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassD -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for in vitro diagnostic devices.</rdfs:comment>
+        <rdfs:label>Class D</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassI -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassI">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for medical devices.</rdfs:comment>
+        <rdfs:label>Class I</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassIII -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassIII">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for medical devices.</rdfs:comment>
+        <rdfs:label>Class III</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassIIa -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassIIa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for medical devices.</rdfs:comment>
+        <rdfs:label>Class IIa</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassIIb -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassIIb">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskClass"/>
+        <rdfs:comment>A regulatory risk class for medical devices.</rdfs:comment>
+        <rdfs:label>Class IIb</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClosedStatus -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClosedStatus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionStatus"/>
+        <rdfs:comment>A status indicating that a corrective action is closed.</rdfs:comment>
+        <rdfs:label>Closed Status</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DEV_001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DEV_001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+        <hasDeviceType rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ImplantableActiveDevice"/>
+        <hasRegulatoryFramework rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MDR"/>
+        <hasRiskClass rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ClassIII"/>
+        <manufacturedBy rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MAN_001"/>
+        <deviceId>DEV-001</deviceId>
+        <deviceName>HeartMate 3 LVAD</deviceName>
+        <intendedPurpose>Ventricular assist device for end-stage heart failure</intendedPurpose>
+        <isActive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isActive>
+        <isIVD rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isIVD>
+        <isImplantable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</isImplantable>
+        <isReusable rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">false</isReusable>
+        <udiDI>(01)00380740009095</udiDI>
+        <rdfs:comment>Device instance created from the dispositius.csv dataset.</rdfs:comment>
+        <rdfs:label>DEV-001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceRelatedRisk -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceRelatedRisk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskType"/>
+        <rdfs:comment>A risk type directly related to the device itself.</rdfs:comment>
+        <rdfs:label>Device Related Risk</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ElectricalRisk -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ElectricalRisk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskCategory"/>
+        <rdfs:comment>A risk category related to electrical malfunction or electrical hazards.</rdfs:comment>
+        <rdfs:label>Electrical Risk</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA_001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA_001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FSCA"/>
+        <hasActionType rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SafetyAlert"/>
+        <hasStatus rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#OpenStatus"/>
+        <respondsToIncident rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#INC_001"/>
+        <actionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-02-01</actionDate>
+        <countriesAffected>EU-wide</countriesAffected>
+        <devicesAffected>850</devicesAffected>
+        <eudamedFSCARef>EU-FSCA-2024-000001</eudamedFSCARef>
+        <fscaDescription>Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0.</fscaDescription>
+        <fscaId>FSCA-001</fscaId>
+        <scope>All HeartMate 3 LVAD units implanted since 2020</scope>
+        <rdfs:comment>FSCA instance created from the accions_correctives.csv dataset.</rdfs:comment>
+        <rdfs:label>FSCA-001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FieldCorrection -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#FieldCorrection">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionType"/>
+        <rdfs:comment>A corrective action type consisting of a field correction.</rdfs:comment>
+        <rdfs:label>Field Correction</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Germany -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Germany">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Country"/>
+        <rdfs:comment>A country represented in the ontology.</rdfs:comment>
+        <rdfs:label>Germany</rdfs:label>
+        <rdfs:sameAs>http://dbpedia.org/resource/Germany</rdfs:sameAs>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#HPRA -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#HPRA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#CompetentAuthority"/>
+        <rdfs:comment>The Health Products Regulatory Authority of Ireland.</rdfs:comment>
+        <rdfs:label>HPRA</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#HighSeverity -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#HighSeverity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeverityLevel"/>
+        <rdfs:comment>A high severity level for a risk.</rdfs:comment>
+        <rdfs:label>High Severity</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#High_Probability -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#High_Probability">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ProbabilityLevel"/>
+        <rdfs:comment>A high probability level for a risk.</rdfs:comment>
+        <rdfs:label>High Probability</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#INC_001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#INC_001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+        <affectsDevice rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DEV_001"/>
+        <associatedWithRisk rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RSK_003"/>
+        <hasIncidentType rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeriousIncident"/>
+        <reportedBy rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MAN_001"/>
+        <correctiveActionTaken rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</correctiveActionTaken>
+        <countryReported>Germany</countryReported>
+        <detectionDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-10</detectionDate>
+        <eudamedIncidentRef>EU-INC-2024-000001</eudamedIncidentRef>
+        <eventDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-08</eventDate>
+        <incidentDescription>Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography.</incidentDescription>
+        <incidentId>INC-001</incidentId>
+        <outcome>Serious patient injury - embolic stroke</outcome>
+        <patientAge rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">58</patientAge>
+        <patientSex>Male</patientSex>
+        <reportDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-01-15</reportDate>
+        <rdfs:comment>Incident instance created from the incidents.csv dataset.</rdfs:comment>
+        <rdfs:label>INC-001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IVDR -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IVDR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RegulatoryFramework"/>
+        <rdfs:comment>The European regulatory framework for in vitro diagnostic devices under Regulation (EU) 2017/746.</rdfs:comment>
+        <rdfs:label>IVDR</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ImplantableActiveDevice -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ImplantableActiveDevice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType"/>
+        <rdfs:comment>A controlled device type representing an implantable and active device.</rdfs:comment>
+        <rdfs:label>Implantable Active Device</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#InVitroDiagnosticAnalyzer -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#InVitroDiagnosticAnalyzer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType"/>
+        <rdfs:comment>A controlled device type representing an in vitro diagnostic analyzer.</rdfs:comment>
+        <rdfs:label>In Vitro Diagnostic Analyzer</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Ireland -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Ireland">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Country"/>
+        <rdfs:comment>A country represented in the ontology.</rdfs:comment>
+        <rdfs:label>Ireland</rdfs:label>
+        <rdfs:sameAs>http://dbpedia.org/resource/Ireland</rdfs:sameAs>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#LowProbability -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#LowProbability">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ProbabilityLevel"/>
+        <rdfs:comment>A low probability level for a risk.</rdfs:comment>
+        <rdfs:label>Low Probability</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#LowSeverity -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#LowSeverity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeverityLevel"/>
+        <rdfs:comment>A low severity level for a risk.</rdfs:comment>
+        <rdfs:label>Low Severity</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MAN_001 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MAN_001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Manufacturer"/>
+        <hasCompetentAuthority rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#HPRA"/>
+        <locatedInCountry rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Ireland"/>
+        <authorizationNumber>IE/2017/001234</authorizationNumber>
+        <contactEmail>regulatory@medtronic.com</contactEmail>
+        <eudamedSRN>SRN-IE-MED-0001</eudamedSRN>
+        <manufacturerId>MAN-001</manufacturerId>
+        <manufacturerName>Medtronic plc</manufacturerName>
+        <rdfs:comment>Manufacturer instance created from the fabricants.csv dataset.</rdfs:comment>
+        <rdfs:label>MAN-001</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MDR -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MDR">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RegulatoryFramework"/>
+        <rdfs:comment>The European regulatory framework for medical devices under Regulation (EU) 2017/745.</rdfs:comment>
+        <rdfs:label>MDR</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Malfunction -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Malfunction">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IncidentType"/>
+        <rdfs:comment>An incident type representing a malfunction of a device.</rdfs:comment>
+        <rdfs:label>Malfunction</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MechanicalRisk -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MechanicalRisk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskCategory"/>
+        <rdfs:comment>A risk category related to mechanical failures or hazards.</rdfs:comment>
+        <rdfs:label>Mechanical Risk</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MediumProbability -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MediumProbability">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ProbabilityLevel"/>
+        <rdfs:comment>A medium probability level for a risk.</rdfs:comment>
+        <rdfs:label>Medium Probability</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MediumSeverity -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#MediumSeverity">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeverityLevel"/>
+        <rdfs:comment>A medium severity level for a risk.</rdfs:comment>
+        <rdfs:label>Medium Severity</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#OngoingStatus -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#OngoingStatus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionStatus"/>
+        <rdfs:comment>A status indicating that a corrective action is ongoing.</rdfs:comment>
+        <rdfs:label>Ongoing Status</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#OpenStatus -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#OpenStatus">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionStatus"/>
+        <rdfs:comment>A status indicating that a corrective action is open.</rdfs:comment>
+        <rdfs:label>Open Status</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RSK_003 -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RSK_003">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Risk"/>
+        <affectsDeviceType rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ImplantableActiveDevice"/>
+        <hasProbability rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#LowProbability"/>
+        <hasRiskCategory rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#BiologicalRisk"/>
+        <hasRiskType rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceRelatedRisk"/>
+        <hasSeverity rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#HighSeverity"/>
+        <imdrfCode>A0201</imdrfCode>
+        <riskDescription>Thrombus formation on device surface causing embolic events</riskDescription>
+        <riskId>RSK-003</riskId>
+        <riskName>Thrombosis - device-related</riskName>
+        <rdfs:comment>Risk instance created from the riscos.csv dataset.</rdfs:comment>
+        <rdfs:label>RSK-003</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Recall -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Recall">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionType"/>
+        <rdfs:comment>A corrective action type consisting of a recall.</rdfs:comment>
+        <rdfs:label>Recall</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ReusableSurgicalInstrument -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ReusableSurgicalInstrument">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#DeviceType"/>
+        <rdfs:comment>A controlled device type representing a reusable surgical instrument.</rdfs:comment>
+        <rdfs:label>Reusable Surgical Instrument</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SafetyAlert -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SafetyAlert">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActionType"/>
+        <rdfs:comment>A corrective action type consisting of a safety alert.</rdfs:comment>
+        <rdfs:label>Safety Alert</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeriousIncident -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#SeriousIncident">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#IncidentType"/>
+        <rdfs:comment>A serious incident reported in relation to a device.</rdfs:comment>
+        <rdfs:label>Serious Incident</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Spain -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Spain">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Country"/>
+        <rdfs:comment>A country represented in the ontology.</rdfs:comment>
+        <rdfs:label>Spain</rdfs:label>
+        <rdfs:sameAs>http://dbpedia.org/resource/Spain</rdfs:sameAs>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#UserRelatedRisk -->
+
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#UserRelatedRisk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#RiskType"/>
+        <rdfs:comment>A risk type related to use, misuse or interaction with the device.</rdfs:comment>
+        <rdfs:label>User Related Risk</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    <rdf:Description rdf:about="urn:swrl:var#d">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#i">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="urn:swrl:var#r">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isActive"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ActiveDevice"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Device"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#isImplantable"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                                <swrl:argument2 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrl:argument2>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#ImplantableDevice"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#Incident"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#i"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#affectsDevice"/>
+                                <swrl:argument1 rdf:resource="urn:swrl:var#i"/>
+                                <swrl:argument2 rdf:resource="urn:swrl:var#d"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#associatedWithRisk"/>
+                                        <swrl:argument1 rdf:resource="urn:swrl:var#i"/>
+                                        <swrl:argument2 rdf:resource="urn:swrl:var#r"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/ericblanestallada/ontologies/2026/3/medical-devices-ontology#exposedToRisk"/>
+                        <swrl:argument1 rdf:resource="urn:swrl:var#d"/>
+                        <swrl:argument2 rdf:resource="urn:swrl:var#r"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/ -->
+
+
